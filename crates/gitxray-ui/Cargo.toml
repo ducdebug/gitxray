@@ -1,0 +1,10 @@
+[package]
+name = "gitxray-ui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+# Kết nối ở Giai đoạn 5 khi vẽ Treemap lên canvas:
+# gitxray-core.workspace = true
+gpui.workspace = true
+gpui_platform.workspace = true

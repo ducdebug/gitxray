@@ -1,0 +1,24 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/gitxray-core",
+    "crates/gitxray-cli",
+    "crates/gitxray-ui",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+anyhow = "1.0.106"
+gitxray-core = { path = "crates/gitxray-core" }
+gix = { version = "0.91.0", default-features = false, features = [
+    "sha1",
+    "max-performance",
+    "revision",
+    "blob-diff",
+    "auto-chain-error",
+] }
+gpui = "0.3.0"
+gpui_platform = "0.3.0"
